@@ -1,0 +1,6 @@
+transformers>=4.46.0
+torch>=2.4.0
+gradio>=4.44.0
+pandas
+accelerate
+sentencepiece
